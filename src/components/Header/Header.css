@@ -1,0 +1,89 @@
+/* src/components/Header/Header.css */
+.header {
+  box-shadow: 0 2px 10px rgba(146, 26, 64, 0.1);
+  margin-bottom: 20px;
+  background-color: #921A40 !important; /* Deep burgundy - important to override Bootstrap */
+  padding: 15px 0;
+}
+
+.navbar {
+  background-color: #921A40 !important; /* Ensure navbar uses your color */
+}
+
+.navbar-brand {
+  font-family: 'Dancing Script', cursive;
+  font-weight: 700;
+  font-size: 2rem !important;
+  color: #F4D9D0 !important; /* Light pink */
+  text-decoration: none !important;
+}
+
+.navbar-brand:hover,
+.navbar-brand:focus {
+  color: #D9ABAB !important; /* Medium pink on hover */
+  text-decoration: none !important;
+}
+
+.nav-link {
+  font-weight: 500;
+  margin: 0 15px;
+  transition: color 0.3s ease;
+  color: #F4D9D0 !important; /* Light pink */
+  text-decoration: none !important;
+}
+
+.nav-link:hover,
+.nav-link:focus {
+  color: #D9ABAB !important; /* Medium pink on hover */
+  background-color: transparent !important; /* Remove any background on hover */
+  text-decoration: none !important;
+}
+
+.nav-link.active {
+  color: #D9ABAB !important; /* Medium pink for active link */
+  background-color: transparent !important;
+}
+
+/* Remove Bootstrap's default focus styles */
+.navbar-toggler:focus {
+  box-shadow: 0 0 0 0.1rem rgba(244, 217, 208, 0.5) !important; /* Light pink focus shadow */
+}
+
+.navbar .badge {
+  background-color: #C75B7A !important; /* Medium-dark pink */
+  color: #F4D9D0 !important; /* Light pink */
+}
+
+.navbar-dark .navbar-toggler {
+  border-color: #F4D9D0;
+  color: #F4D9D0;
+}
+
+.navbar-dark .navbar-toggler-icon {
+  background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3e%3cpath stroke='rgba(244, 217, 208, 1)' stroke-linecap='round' stroke-miterlimit='10' stroke-width='2' d='M4 7h22M4 15h22M4 23h22'/%3e%3c/svg%3e");
+}
+
+/* Remove any default outline/focus styles from Bootstrap */
+.navbar-nav .nav-link:focus {
+  outline: none;
+  box-shadow: none;
+}
+
+/* Mobile menu styles */
+@media (max-width: 991.98px) {
+  .navbar-nav {
+    background-color: #921A40; /* Deep burgundy for mobile menu */
+    padding: 10px;
+    border-radius: 8px;
+  }
+  
+  .nav-link {
+    margin: 5px 0;
+    padding: 8px 15px !important;
+    border-radius: 4px;
+  }
+  
+  .nav-link:hover {
+    background-color: #C75B7A !important; /* Medium-dark pink on hover for mobile */
+  }
+}

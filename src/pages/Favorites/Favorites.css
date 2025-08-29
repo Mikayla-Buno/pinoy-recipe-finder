@@ -1,0 +1,54 @@
+/* src/pages/Favorites/Favorites.css */
+.favorites {
+  padding: 20px 0;
+  min-height: calc(100vh - 76px);
+}
+
+.favorites h1 {
+  color: #921A40; /* Deep burgundy */
+  margin-bottom: 30px;
+  text-align: center;
+  font-weight: 700;
+  font-family: 'Dancing Script', cursive;
+  font-size: 3rem;
+}
+
+.favorites .subtitle {
+  color: #C75B7A; /* Medium-dark pink */
+  text-align: center;
+  margin-bottom: 40px;
+  font-size: 1.2rem;
+}
+
+.favorites .btn {
+  margin-top: 20px;
+  background-color: #921A40; /* Deep burgundy */
+  border-color: #921A40;
+  color: #F4D9D0; /* Light pink */
+  transition: all 0.3s ease;
+}
+
+.favorites .btn:hover {
+  background-color: #C75B7A; /* Medium-dark pink */
+  border-color: #C75B7A;
+  color: #F4D9D0; /* Light pink */
+}
+
+.favorites .empty-state {
+  text-align: center;
+  padding: 60px 0;
+  color: #C75B7A; /* Medium-dark pink */
+}
+
+.favorites .empty-state i {
+  font-size: 4rem;
+  margin-bottom: 20px;
+  color: #D9ABAB; /* Medium pink */
+}
+
+.favorites .empty-state h3 {
+  color: #921A40; /* Deep burgundy */
+  margin-bottom: 15px;
+  font-family: 'Dancing Script', cursive;
+  font-size: 2rem;
+}

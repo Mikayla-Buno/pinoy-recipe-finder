@@ -1,0 +1,71 @@
+/* src/components/RecipeCard/RecipeCard.css */
+.recipe-card {
+  background-color: #FFFFFF;
+  border: none;
+  border-radius: 12px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  overflow: hidden;
+  height: 100%;
+}
+
+.recipe-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 20px rgba(146, 26, 64, 0.15);
+}
+
+.recipe-card .card-title {
+  color: #921A40; /* Deep burgundy */
+  font-weight: 600;
+  font-size: 1.25rem;
+  min-height: 60px;
+}
+
+.recipe-card .card-text {
+  color: #C75B7A; /* Medium-dark pink */
+  font-size: 0.9rem;
+  min-height: 72px;
+  overflow: hidden;
+  position: relative;
+  line-height: 1.5;
+  max-height: 4.5em; /* 3 lines * 1.5 line-height */
+}
+
+/* Multi-line text truncation with ellipsis using a gradient fade */
+.recipe-card .card-text::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  right: 0;
+  width: 30%;
+  height: 1.5em;
+  background: linear-gradient(to right, transparent, #FFFFFF 70%);
+}
+
+.recipe-card .badge {
+  font-size: 0.8rem;
+  padding: 6px 10px;
+}
+
+.recipe-card img {
+  height: 200px;
+  object-fit: cover;
+  border-bottom: 3px solid #D9ABAB; /* Medium pink */
+}
+
+.recipe-card .card-footer {
+  background-color: #F4D9D0; /* Light pink */
+  border-top: none;
+  padding: 12px 20px;
+}
+
+.recipe-card .card-footer .btn {
+  font-weight: 500;
+  width: 100%;
+}
+
+/* Simple text truncation for single line */
+.recipe-card .card-title {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}

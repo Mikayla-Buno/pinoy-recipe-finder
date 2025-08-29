@@ -1,0 +1,36 @@
+/* src/pages/Home/Home.css */
+.home {
+  padding: 20px 0;
+  min-height: calc(100vh - 76px);
+}
+
+.home h1 {
+  color: #921A40; /* Deep burgundy */
+  margin-bottom: 30px;
+  text-align: center;
+  font-weight: 700;
+  font-family: 'Dancing Script', cursive;
+  font-size: 3rem;
+}
+
+.home .subtitle {
+  color: #C75B7A; /* Medium-dark pink */
+  text-align: center;
+  margin-bottom: 40px;
+  font-size: 1.2rem;
+}
+
+.home .row {
+  margin-top: 20px;
+}
+
+.home .no-recipes {
+  text-align: center;
+  color: #C75B7A; /* Medium-dark pink */
+  font-size: 1.1rem;
+  padding: 40px 0;
+}
+
+.home .no-recipes .btn {
+  margin-top: 20px;
+}
